@@ -1,0 +1,142 @@
+body {
+  background: #0d1020;
+  color: #fff;
+  font-family: system-ui, sans-serif;
+}
+
+.navbar {
+  background: #141d36;
+  border-bottom: 1px solid #fff;
+}
+
+.navbar-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px 60px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #aaa;
+}
+
+.btn-login {
+  background: #3b5cff;
+  border: none;
+  padding: 8px 16px;
+  color: white;
+  border-radius: 20px;
+}
+
+/* CONTENT WRAPPER */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 60px;
+}
+
+/* HERO */
+.hero {
+  margin: 40px 0;
+  height: 380px;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+}
+
+.hero-content {
+  max-width: 650px;
+  padding: 60px;
+  border: #1a7ea2 solid 1px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #1b4369, #31566d);
+}
+
+.hero h1 {
+  font-size: 40px;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  line-height: 1.6;
+  color: #d0d3ff;
+}
+
+/* CATEGORIES */
+.categories {
+  margin: 60px 0;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.category-image {
+  height: 100px;
+  border-radius: 16px;
+  background: #1a2033;
+  margin-bottom: 12px;
+}
+
+.category-item h3 {
+  margin-top: 12px;
+}
+
+.category-item p {
+  margin-top: 6px;
+  color: #aeb4ff;
+}
+
+/* FEATURED */
+.featured {
+  margin: 80px 0;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 40px;
+}
+
+.featured-image {
+  height: 260px;
+  border-radius: 18px;
+  background: radial-gradient(circle, #1c2c2f, #0a1215);
+}
+
+.featured-content button {
+  margin-top: 16px;
+}
+
+/* TRENDING */
+.trending {
+  margin: 80px 0;
+}
+
+.trending-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.trend-image {
+  height: 160px;
+  border-radius: 16px;
+  background: #1a2033;
+  margin-bottom: 12px;
+}
+
+.trend-card p {
+  color: #aeb4ff;
+}
